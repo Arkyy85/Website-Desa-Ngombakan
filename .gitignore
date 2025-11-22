@@ -1,0 +1,19 @@
+# Node modules
+node_modules/
+
+# Build output / library folder
+lib/
+
+# Optional: logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Optional: environment variables
+.env
+.env.local
+.env.*.local
+
+# Optional: OS files
+.DS_Store
+Thumbs.db
